@@ -13,7 +13,7 @@ public class PaymentService {
 
     @PostConstruct
     public void afterInit(){
-        System.out.println("B4 paying");
+        System.out.println("Before paying");
     }
 
     @PreDestroy
