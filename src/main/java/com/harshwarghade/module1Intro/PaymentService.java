@@ -16,7 +16,7 @@ public class PaymentService {
         System.out.println("Before  paying");
     }
 
-    @PreDestroy
+//    @PreDestroy
     public void beforeDestroy(){
         System.out.println("Payment is done");
     }
