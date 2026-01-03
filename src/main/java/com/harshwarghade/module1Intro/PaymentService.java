@@ -11,7 +11,7 @@ public class PaymentService {
         System.out.println("Paying..");
     }
 
-    @PostConstruct
+//    @PostConstruct
     public void afterInit(){
         System.out.println("Before  paying");
     }
